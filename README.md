@@ -17,8 +17,7 @@ My name is **Louis Young**, born in 2000, a **Senior Web Development Engineer** 
 * 🔭 I'm mainly working on Web frontend develop and Python fullstack develop.
 * 🧐 My core expertise is `TypeScript` & `React`, and I'm exploring AI engineering now.
 * 👩‍💻 My personal website is 👉🏻 [loui.cc](https://loui.cc)
-* 👾 I love Minecraft. [You might like it ?](https://github.com/louisyoungx/bedrock-server-backup)
-* 🌭 My dream: `Go to US for CS Master next year` & `while(sleeping){money++;}`
+* 🌭 My dream: `while(sleeping){money++;}`
 * ⭐️ Big fan of [Renovamen](https://github.com/Renovamen).
 
 
