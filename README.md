@@ -12,7 +12,7 @@
 <img src="./img/cat.gif" width="150"/> 
 </div>
 
-My name is **Louis Young**, born in 2000, a **Senior Web Development Engineer** dedicated to building AI-powered web solutions 🤖️ at **ByteDance** 🚀. I graduated from **NCHU** in China 🇨🇳 with a Degree in *Computer Science*, and I'm passionate about exploring AI-driven frontend innovations.
+My name is **Louis Young**, a **Senior Web Development Engineer** dedicated to building AI-powered web solutions 🤖️ at **ByteDance** 🚀. I'm passionate about exploring AI-driven frontend innovations.
 
 * 🔭 I'm mainly working on Web frontend develop and Python fullstack develop.
 * 🧐 My core expertise is `TypeScript` & `React`, and I'm exploring AI engineering now.
