@@ -1,98 +1,30 @@
-<!-- Welcome Section -->
+# Hi, I’m Louis. <img src="./art/peek.svg" width="48" alt="Black cat peeking up">
 
-# Hey There!<img src="./img/wave.gif" width="50px">I am Louis Young<img src="./img/fox.gif" width=90px>
+I’m a software engineer at **ByteDance**, based in Hangzhou, China.
 
-<div align="center">
-<img src="https://profile-counter.glitch.me/{louisyoungx}/count.svg" /> 
-</div>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/lake-night.svg">
+  <img src="./art/lake-day.svg" width="100%" alt="A black cat looking out over West Lake in Hangzhou">
+</picture>
+</p>
 
-## 🤵 About Me
+These days, I work on coding agents and their evaluation. I spend much of my time figuring out how to measure what AI systems are capable of, where they fall short, and how to make them better at solving real-world software engineering problems.
 
-<div align="center">
-<img src="./img/cat.gif" width="150"/> 
-</div>
+Over the past few years, the way I build software has changed quite a bit. I rarely write code by hand anymore. Most of my time goes into defining problems, designing systems, experimenting with ideas, and evaluating the results.
 
-My name is **Louis Young**, a **Senior Web Development Engineer** dedicated to building AI-powered web solutions 🤖️ at **ByteDance** 🚀. I'm passionate about exploring AI-driven frontend innovations.
+> I’m curious about what happens when the cost of turning an idea into working software approaches zero, and what that means for the way we work and live.
 
-* 🔭 I'm mainly working on Web frontend develop and Python fullstack develop.
-* 🧐 My core expertise is `TypeScript` & `React`, and I'm exploring AI engineering now.
-* 👩‍💻 My personal website is 👉🏻 [loui.cc](https://loui.cc)
-* 🌭 My dream: `while(sleeping){money++;}`
-* ⭐️ Big fan of [Renovamen](https://github.com/Renovamen).
+## A little more about me
 
+I’ve always enjoyed figuring out how things work. Lately, I’ve been particularly curious about robotics, embodied AI, and how intelligence translates into the physical world.
 
+Outside of work, I enjoy photography, painting, reading, and tinkering with my home lab.
 
-<!-- Hobbies Section -->
+I tend to pick up new interests faster than I can finish the old ones.
 
-## 💻 Hobbies
-- 📷 Photography 📸 
-- 🎨 Painting 🖌
-- 📖 Light Reading 🖋
-- 💾 Home Lab ⌨️
-- 💫 Participate In Open Source Projects ✨
+---
 
-<!-- Some information about my programming, such as Github status, Github repository language usage statistics, common programming languages, common programming frameworks and IDE tools, Github fan likes visitors -->
+<img align="right" src="./art/nap.svg" width="94" alt="Sleeping black cat">
 
-## 🏆 Github Status
-<!-- Github状态 -->
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=louisyoungx&show_icons=true&theme=tokyonight" alt="my github stats" width="420"/>
-</P>
-
-<!-- Github仓库内编程语言使用情况统计 -->
-
-<!-- 常用的编程语言 -->
-
-<img align="right" width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=louisyoungx&theme=light&show_icons=true&hide=jupyter" alt="my github stats" width="420"/>
-
-<p align ="left">
-  <br />
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21~bgwhite.svg"></code>
-  <code><img width="10%"   src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-ar21~bgwhite.svg"></code>
-	<code><img width="10%"   src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-  <br />
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/nextjs/nextjs-ar21~bgwhite.svg"></code>
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg"></code>
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg"></code>
-  <br />
-  <code><img width="10%"   src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/linux/linux-ar21.svg"></code>
-  <code><img width="10%"  src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg"></code>
-  <br>
-</p> 
-
-
-![Vue](https://img.shields.io/badge/Vue.js-37ADB9?style=for-the-badge&logo=Vue.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-563D7C?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen)
-![Django](https://img.shields.io/badge/-django-darkgreen?style=for-the-badge&logo=django&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-
-
-## 📬 Get In Touch
-
-<img align= "right" width= "250" src= "./img/rabbit.gif"/>
-
-<!-- HomePage -->
-<a href="https://loui.cc" target="_blank"> 
-<img src="https://img.shields.io/badge/Website-loui.cc-blue">
-</a>
-</br>
-<!-- Github -->
-<a href="https://github.com/louisyoungx" target="_blank"> 
-<img src="https://img.shields.io/badge/Github-louisyoungx-%2324292F">
-</a>
-</br>
-<!-- Gitee -->
-<a href="https://gitee.com/louisyoungx" target="_blank"> 
-<img src="https://img.shields.io/badge/Gitee-louisyoungx-%23C71D23">
-</a>
-</br>
-
-
-
+[Personal website](https://rocke.top) · [GitHub](https://github.com/louisyoungx)

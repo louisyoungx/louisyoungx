@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="avatar">
+<style>.eyes{transform-origin:50px 56px;animation:blink 5s infinite}@keyframes blink{0%,45%,49%,53%,98%,100%{transform:scaleY(1)}47%,51%{transform:scaleY(.08)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><path fill="#35343e" d="M11 100Q20 61 26 33Q27 23 32 28Q38 32 41 40Q50 37.5 59 40Q64 31 70 27Q74 25 75 32Q81 65 89 100Z"/>
+<path fill="#45444f" d="M26 100Q28 76 50 76T74 100Z"/>
+<g class="eyes" fill="#24221f" stroke="#ffe06a" stroke-width="1.35"><circle cx="34" cy="56" r="3.8"/><circle cx="68" cy="56" r="3.8"/></g>
+<path d="M50.7 57v4.6l-2.9 2.9m2.9-2.9 3 2.9" fill="none" stroke="#25252f" stroke-width="1.25" stroke-linecap="round"/>
+<path fill="#f9a999" d="M50.7 58.2q-3.3-2.4 0-2.5 3.4.1 0 2.5"/></svg>

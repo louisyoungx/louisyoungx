@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 74" role="img" aria-label="nap">
+<style>@media(prefers-color-scheme:dark){.silhouette{stroke:#9999b2;stroke-width:2.2;paint-order:stroke fill}}.breath{animation:rest 3.4s ease-in-out infinite;transform-origin:90px 68px}@keyframes rest{50%{transform:scaleY(.9)}}.zz{animation:float 3.4s ease-out infinite}.later{animation-delay:-1.7s}@keyframes float{0%,100%{opacity:0}40%{opacity:1}100%{transform:translate(3px,-6px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="breath"><path class="silhouette" fill="#35343e" d="M44 63C40 14 132 9 137 59Q137 68 126 68H40Z"/>
+<path fill="#474650" d="M68 65Q92 31 124 59L119 66Z"/></g>
+<path class="silhouette" fill="#35343e" d="M9 59Q12 40 21 25Q23 21 26 25L36 35Q48 33 56 36L69 26Q72 24 73 29L75 58Q76 70 62 70H20Q8 70 9 59Z"/>
+<path d="M21 51q5 5 10 0m21 0q5 5 10 0" stroke="#ffe06a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M39 54q2-2 5 0l-2.5 2Z" fill="#ffa998"/>
+<path d="M128 57Q145 68 113 68H74" stroke="#35343e" stroke-linecap="round" stroke-width="11" fill="none"/>
+<g fill="#494853"><ellipse cx="23" cy="66" rx="11" ry="6"/><ellipse cx="58" cy="66" rx="11" ry="6"/></g>
+<g stroke="#8296c4" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path class="zz" d="M78 21h7l-7 8h7"/><path class="zz later" d="M91 7h10L91 18h10"/></g></svg>
