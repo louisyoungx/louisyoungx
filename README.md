@@ -4,8 +4,8 @@ I’m a software engineer at **ByteDance**, based in Hangzhou, China.
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./art/lake-night.svg">
-  <img src="./art/lake-day.svg" width="100%" alt="A black cat looking out over West Lake in Hangzhou">
+  <source media="(prefers-color-scheme: dark)" srcset="./art/west-lake-night.svg">
+  <img src="./art/west-lake-day.svg" width="100%" alt="A black cat looking out over West Lake in Hangzhou">
 </picture>
 </p>
 
