@@ -1,3 +1,17 @@
+function changeTheme(update) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.hidden) {
+    update();
+  } else if (document.startViewTransition) {
+    // A second click can supersede the first capture before it is ready.
+    document.startViewTransition(update).ready.catch((error) => {
+      if (error.name !== "AbortError") console.warn(error);
+    });
+  } else {
+    root.classList.add("theme-fade");
+    update();
+    setTimeout(() => root.classList.remove("theme-fade"), 400);
+  }
+}
 const root = document.documentElement
 const system = window.matchMedia('(prefers-color-scheme: dark)')
 const content = document.querySelector('#content')
@@ -10,20 +24,20 @@ function syncTheme() {
   for (const button of buttons) {
     button.setAttribute('aria-pressed', String(button.dataset.mode === mode))
   }
-  // Override only the dark source when a manual choice differs from the OS.
-  for (const source of content.querySelectorAll('picture source')) {
-    source.media = mode === 'auto' ? '(prefers-color-scheme: dark)' : dark ? 'all' : 'not all'
-  }
 }
 
 for (const button of buttons) {
   button.onclick = () => {
     mode = button.dataset.mode
-    syncTheme()
+    const dark = mode === 'dark' || (mode === 'auto' && system.matches)
+    if (dark === (root.dataset.theme === 'dark')) syncTheme()
+    else changeTheme(syncTheme)
     try { localStorage.setItem('profile-theme', mode) } catch {}
   }
 }
-system.addEventListener('change', syncTheme)
+system.addEventListener('change', () => {
+  if (mode === 'auto') changeTheme(syncTheme)
+})
 syncTheme()
 
 async function loadProfile() {
@@ -31,7 +45,15 @@ async function loadProfile() {
   if (!response.ok) throw Error('Could not load README')
   const markdown = await response.text()
   if (!markdown.startsWith('# ')) throw Error('Expected a profile README')
-  content.innerHTML = marked.parse(markdown, { gfm: true })
+  // Keep one animation timeline here. GitHub still needs the two fixed palettes.
+  const template = document.createElement('template')
+  template.innerHTML = marked.parse(markdown, { gfm: true })
+  const lake = template.content.querySelector('picture img[src="./art/west-lake-day.svg"]')
+  if (lake) {
+    lake.closest('picture').querySelector('source')?.remove()
+    lake.src = './art/west-lake.svg'
+  }
+  content.replaceChildren(template.content)
   syncTheme()
 }
 loadProfile().catch(() => content.classList.add('unavailable'))

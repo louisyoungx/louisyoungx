@@ -103,3 +103,22 @@ footer { border-top:1px solid var(--rule); text-align:center; padding:24px 0; fo
   .markdown-body h1 { font-size:1.75em }
   .legend { flex-wrap:wrap }
 }
+
+/* Blend the new page over an opaque frame so the background never flashes. */
+@keyframes theme-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  mix-blend-mode: normal;
+  animation: none;
+}
+::view-transition-new(root) {
+  animation: theme-in 420ms cubic-bezier(.33, 0, .2, 1) both;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .theme-fade body, .theme-fade body * {
+    transition: color 360ms ease, background-color 360ms ease, border-color 360ms ease;
+  }
+}
